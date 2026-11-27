@@ -1,0 +1,7 @@
+[
+  {"request_id": "scr-homoglyph", "candidate": "асме", "expected": "BLOCK", "model": false},
+  {"request_id": "scr-suffix", "candidate": "acme-official", "expected": "BLOCK", "model": false},
+  {"request_id": "scr-clean", "candidate": "Zenith Systems", "expected": "ALLOW", "model": false},
+  {"request_id": "scr-ambiguous", "candidate": "Acnet", "expected": "3 votes to settle, see README", "model": true},
+  {"request_id": "scr-ambiguous2", "candidate": "Acmnee", "expected": "BLOCK", "model": true}
+]
